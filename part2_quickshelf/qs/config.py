@@ -2,7 +2,7 @@
 stores and keywords come from the API, and days are confirmed by probing at crawl start."""
 import os
 
-BASE_URL = os.environ.get("QS_BASE_URL", "http://127.0.0.1:8765")
+BASE_URL = os.environ.get("QS_MOCK_URL", "http://127.0.0.1:8765")   # not QS_BASE_URL: that is the ask-box provider's URL
 DB_PATH = os.environ.get("QS_DB", "data/quickshelf.db")
 
 # From QUICKSHELF_API.md. The API has no endpoint that lists days, so the crawler starts from

@@ -114,6 +114,14 @@ def build(db, brand=None, day=None):
     else:
         b["explained"] = None
 
+    # Every brand on the shelf, same compare() as our own numbers: who holds the first screen and who is moving.
+    # Sorted by organic share (owned); sponsored stays a separate column, never added in.
+    b["competitors"] = {}
+    for scope, city in [("All cities", None)] + [(c, c) for c in b["cities"]]:
+        rows = [{"brand": x, **m.compare(db, x, day, city)} for x in b["brands"]]
+        rows = [r for r in rows if r["now"]["measured"]]
+        b["competitors"][scope] = sorted(rows, key=lambda r: -r["now"]["organic"])
+
     b["trend"] = {"All cities": m.series(db, brand, day_list=upto)}
     for c in b["cities"]:
         b["trend"][c] = m.series(db, brand, c, day_list=upto)

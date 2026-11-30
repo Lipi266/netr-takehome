@@ -61,7 +61,7 @@ def main():
     a = ap.parse_args()
     seed = a.seed if a.seed is not None else random.randrange(10_000)
     rng = random.Random(seed)
-    base = os.environ.get("QS_BASE_URL", "http://127.0.0.1:8765")
+    base = os.environ.get("QS_MOCK_URL", "http://127.0.0.1:8765")
     try:
         urllib.request.urlopen(base + "/health", timeout=5)
     except OSError:

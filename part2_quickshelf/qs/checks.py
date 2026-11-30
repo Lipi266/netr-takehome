@@ -85,6 +85,12 @@ def run(db, log=print):
                 continue
             same = [kd for kd in common if by_store[a][kd] == by_store[b][kd]]
             share = len(same) / len(common)
+            if share == 1.0 and len(common) < ALIAS_MIN_COMPARED:
+                # identical on everything compared so far, but too little to call it one store (e.g. a crawl
+                # still in progress). Not flagged as a one-day mix-up either: that needs them to differ elsewhere.
+                add("duplicate_store", "info", f"{a} and {b} have matched on all {len(common)} searches compared so far; "
+                    f"too few to decide whether they are one store")
+                continue
             if share >= ALIAS_MIN_SHARE and len(common) >= ALIAS_MIN_COMPARED:
                 physical[b] = physical[a]
                 coords = (stores[a]["lat"], stores[a]["lng"]) == (stores[b]["lat"], stores[b]["lng"])

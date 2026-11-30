@@ -4,7 +4,7 @@
     python3 crawl.py              # crawl whatever is missing, then rebuild the parsed tables
     python3 crawl.py --status     # what's measured, what isn't, and why (no network)
 
-Environment: QS_BASE_URL (default http://127.0.0.1:8765), QS_DB (default data/quickshelf.db).
+Environment: QS_MOCK_URL (default http://127.0.0.1:8765), QS_DB (default data/quickshelf.db).
 """
 import argparse, json, os, sys
 from collections import Counter

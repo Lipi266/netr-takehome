@@ -7,10 +7,11 @@
     /                          latest day, brand from QS_BRAND (default Peakfuel)
     /?day=2026-11-11           any crawled day
     /?brand=Brawn              any brand on the shelf
-    /ask?q=...                 the ask-box. Either provider:
+    /ask?q=...                 the ask-box as its own page (works without JavaScript). Either provider:
                                  ANTHROPIC_API_KEY (+ QS_MODEL, default claude-opus-5-5), or
                                  QS_PROVIDER=openai QS_BASE_URL=... QS_API_KEY=... QS_MODEL=...
                                  (any OpenAI-compatible API, e.g. https://api.venice.ai/api/v1)
+    /ask.json?q=...            the same answer as JSON, for the ask-box on the dashboard
     /health                    is there data, and how fresh
 """
 import argparse, json, os, sys, traceback
@@ -20,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from qs import config, metrics as m
 from qs.db import DB
 from qs.morning import build
-from qs.page import error_page, render, render_answer
+from qs.page import digest, error_page, render, render_answer
 from qs import ask as askbox
 
 DB_ = None
@@ -49,6 +50,8 @@ class Handler(BaseHTTPRequestHandler):
                 ready = ready_reason()
                 return self.send(200, json.dumps({"ready": ready is None, "why_not": ready,
                                                   "latest_day": None if ready else m.latest_day(DB_)}), "application/json")
+            if u.path == "/ask.json":
+                return self.send(200, json.dumps(ask_json((q.get("q") or "").strip()), default=str), "application/json")
             if u.path == "/ask":
                 why = ready_reason()
                 if why:
@@ -77,6 +80,23 @@ class Handler(BaseHTTPRequestHandler):
             self.send(500, error_page("Something broke", "The page couldn't be built; the server log has the details."))
 
 
+def ask_json(question):
+    """The dashboard's ask-box: the answer plus the server-recorded trace, digested like the /ask page."""
+    why = ready_reason()
+    if why:
+        return {"unavailable": why}
+    ok, reason = askbox.available()
+    if not ok:
+        return {"unavailable": reason}
+    if not question:
+        return {"error": "Type a question first."}
+    r = askbox.ask(DB_, question)
+    return {"answer": r.get("answer"), "error": r.get("error"), "provider": r.get("provider"), "model": r.get("model"),
+            "turns": r.get("turns"), "usage": r.get("usage"),
+            "trace": [{"tool": t["tool"], "input": {k: v for k, v in t["input"].items() if v is not None},
+                       "ok": not t["error"], "digest": digest(t["output"])} for t in r.get("trace", [])]}
+
+
 def ready_reason():
     """None if the page can be built, else what to run first."""
     tables = {r[0] for r in DB_.q("SELECT name FROM sqlite_master WHERE type='table'")}
@@ -97,6 +117,8 @@ def main():
     DB_ = DB(a.db)
     srv = ThreadingHTTPServer((a.host, a.port), Handler)
     print(f"Morning brief on http://{a.host}:{a.port}  (Ctrl+C to stop)", flush=True)
+    ok, reason = askbox.available()
+    print(f"Ask-box: on ({askbox.describe()})" if ok else f"Ask-box: off. {reason}", flush=True)
     try:
         srv.serve_forever()
     except KeyboardInterrupt:

@@ -19,7 +19,7 @@ from . import config
 SCHEMA = """
 DROP TABLE IF EXISTS fs_cells;
 CREATE TABLE fs_cells (store TEXT, city TEXT, keyword TEXT, day TEXT, monthly_searches INTEGER,
-  measured INTEGER, slots INTEGER, PRIMARY KEY (store, keyword, day));
+  measured INTEGER, slots INTEGER, state TEXT, PRIMARY KEY (store, keyword, day));
 DROP TABLE IF EXISTS fs_brand;
 CREATE TABLE fs_brand (store TEXT, keyword TEXT, day TEXT, brand TEXT, organic INTEGER, sponsored INTEGER,
   buyable INTEGER, PRIMARY KEY (store, keyword, day, brand));
@@ -34,7 +34,8 @@ def build(db):
     with db.tx() as c:
         c.execute("""INSERT INTO fs_cells
             SELECT cv.store, s.city, cv.keyword, cv.day, k.monthly_searches, cv.page1_measured,
-                   (SELECT COUNT(*) FROM results r WHERE r.store=cv.store AND r.keyword=cv.keyword AND r.day=cv.day AND r.position<=?)
+                   (SELECT COUNT(*) FROM results r WHERE r.store=cv.store AND r.keyword=cv.keyword AND r.day=cv.day AND r.position<=?),
+                   cv.state
             FROM coverage cv JOIN stores s ON s.store_id=cv.store JOIN keywords k ON k.keyword=cv.keyword
             WHERE cv.duplicate=0""", (fs,))
         c.execute("""INSERT INTO fs_brand
@@ -98,10 +99,16 @@ def share(db, brand, day_list, city=None, keyword=None, store=None):
     w_m = sum(c["monthly_searches"] for c in measured)
     coverage = w_m / w_all if w_all else 0.0
     if not measured or coverage < config.TRUST_MIN:
-        unm = len(cells) - len(measured)
+        missing = [c for c in cells if not c["measured"]]
+        not_crawled = sum(c["state"] == "not crawled" for c in missing)
+        why = []
+        if not_crawled:
+            why.append(f"{not_crawled} not crawled yet")
+        if len(missing) - not_crawled:
+            why.append(f"{len(missing) - not_crawled} could not be read from the platform")
         return {"measured": False, "coverage": coverage,
                 "reason": f"only {coverage:.0%} of first screens (by search volume) were measured; "
-                          f"{unm} of {len(cells)} could not be read from the platform"}
+                          f"of {len(cells)}, {' and '.join(why)}"}
     ph = ",".join("?" * len(day_list))
     got = {(r["store"], r["keyword"], r["day"]): r for r in db.q(
         f"SELECT * FROM fs_brand WHERE brand=? AND day IN ({ph}) AND (? IS NULL OR keyword=?) AND (? IS NULL OR store=?)",
