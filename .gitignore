@@ -11,6 +11,9 @@ part1_zepto/raw/
 # Recon's saved response still has a session id in it; the samples replace it.
 recon/search_response_page0.json
 
+# Part 2's SQLite database: reviewers build their own by running the crawler.
+part2_quickshelf/data/
+
 # Test run, not a deliverable.
 part1_zepto/out/zepto_search_smoke*
 
@@ -22,3 +25,6 @@ Founding Engineer take-home*.docx
 .Rhistory
 __pycache__/
 *.pyc
+
+# Local dev-tool config
+.claude/
