@@ -1,0 +1,5 @@
+# Captures contain session tokens and cookies: never commit them.
+*.curl
+*.har
+raw_private/
+__pycache__/

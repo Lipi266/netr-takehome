@@ -1,0 +1,24 @@
+# Login captures hold session tokens: never commit them.
+*.curl
+*.har
+part1_zepto/session/
+
+# Personal notes, not part of the submission.
+NETR_PLAYBOOK.md
+
+# The full raw crawl stays local; redacted samples are in part1_zepto/samples/.
+part1_zepto/raw/
+# Recon's saved response still has a session id in it; the samples replace it.
+recon/search_response_page0.json
+
+# Test run, not a deliverable.
+part1_zepto/out/zepto_search_smoke*
+
+# The brief itself (reviewers already have it). Delete this line to include it.
+Founding Engineer take-home*.docx
+
+# Local clutter
+.DS_Store
+.Rhistory
+__pycache__/
+*.pyc

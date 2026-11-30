@@ -1,0 +1,626 @@
+{
+ "endpoint": "https://bff-gateway.zepto.com/user-search-service/api/v3/search",
+ "client": "python",
+ "capture_age_min": 1,
+ "header_names": [
+  "accept",
+  "accept-language",
+  "app_sub_platform",
+  "app_version",
+  "appversion",
+  "auth_from_cookie",
+  "auth_revamp_flow",
+  "compatible_components",
+  "content-type",
+  "device_id",
+  "deviceid",
+  "marketplace_type",
+  "origin",
+  "platform",
+  "priority",
+  "referer",
+  "request-signature",
+  "request_id",
+  "requestid",
+  "sec-ch-ua",
+  "sec-ch-ua-mobile",
+  "sec-ch-ua-platform",
+  "sec-fetch-dest",
+  "sec-fetch-mode",
+  "sec-fetch-site",
+  "session_id",
+  "sessionid",
+  "source",
+  "store_etas",
+  "store_id",
+  "store_ids",
+  "store_serviceability",
+  "storeid",
+  "tenant",
+  "user-agent",
+  "x-csrf-secret",
+  "x-timezone",
+  "x-widget-id",
+  "x-without-bearer",
+  "x-xsrf-token"
+ ],
+ "cookie_names": [
+  "_gcl_au",
+  "_ga",
+  "aws-waf-token",
+  "_fbp",
+  "isAuth",
+  "user_id",
+  "_ga_37QQVCR1ZS",
+  "accessToken",
+  "refreshToken",
+  "_ga_52LKG2B3L1"
+ ],
+ "required_headers": [
+  "appversion",
+  "device_id",
+  "deviceid",
+  "request_id",
+  "requestid",
+  "session_id",
+  "sessionid",
+  "store_ids",
+  "store_serviceability",
+  "storeid",
+  "tenant",
+  "user-agent",
+  "x-csrf-secret",
+  "x-timezone",
+  "x-widget-id",
+  "x-without-bearer",
+  "x-xsrf-token"
+ ],
+ "result_changing_headers": [],
+ "required_cookies": [
+  "_gcl_au",
+  "_ga",
+  "aws-waf-token",
+  "_fbp",
+  "isAuth",
+  "user_id",
+  "_ga_37QQVCR1ZS",
+  "accessToken",
+  "refreshToken",
+  "_ga_52LKG2B3L1"
+ ],
+ "needed_as_group": {
+  "store": [
+   "store_etas",
+   "store_id",
+   "store_ids",
+   "store_serviceability",
+   "storeid"
+  ],
+  "session": [
+   "session_id",
+   "sessionid"
+  ],
+  "device": [
+   "device_id",
+   "deviceid"
+  ],
+  "request id": [
+   "request_id",
+   "requestid"
+  ]
+ },
+ "tests": [
+  {
+   "test": "baseline (unchanged)",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": null,
+   "ms": 588
+  },
+  {
+   "test": "baseline again (natural variation)",
+   "verdict": "CHANGED",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 455
+  },
+  {
+   "test": "remove request-signature",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 444
+  },
+  {
+   "test": "corrupt one character of request-signature",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 513
+  },
+  {
+   "test": "different query, old signature",
+   "verdict": "CHANGED",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.0,
+   "ms": 577
+  },
+  {
+   "test": "new random body.userSessionId",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 522
+  },
+  {
+   "test": "remove request_id",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 64
+  },
+  {
+   "test": "fresh random request_id",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 368
+  },
+  {
+   "test": "remove requestid",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 123
+  },
+  {
+   "test": "fresh random requestid",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 444
+  },
+  {
+   "test": "remove accept",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 585
+  },
+  {
+   "test": "remove accept-language",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 529
+  },
+  {
+   "test": "remove app_sub_platform",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 478
+  },
+  {
+   "test": "remove app_version",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 478
+  },
+  {
+   "test": "remove appversion",
+   "verdict": "FAIL-SOFT",
+   "status": 200,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 199
+  },
+  {
+   "test": "remove auth_from_cookie",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.889,
+   "ms": 335
+  },
+  {
+   "test": "remove auth_revamp_flow",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 625
+  },
+  {
+   "test": "remove compatible_components",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 465
+  },
+  {
+   "test": "remove content-type",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 513
+  },
+  {
+   "test": "remove device_id",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 61
+  },
+  {
+   "test": "remove deviceid",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 165
+  },
+  {
+   "test": "remove marketplace_type",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 494
+  },
+  {
+   "test": "remove origin",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 567
+  },
+  {
+   "test": "remove platform",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 473
+  },
+  {
+   "test": "remove priority",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 373
+  },
+  {
+   "test": "remove referer",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 580
+  },
+  {
+   "test": "remove sec-ch-ua",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 413
+  },
+  {
+   "test": "remove sec-ch-ua-mobile",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 584
+  },
+  {
+   "test": "remove sec-ch-ua-platform",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 450
+  },
+  {
+   "test": "remove sec-fetch-dest",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 543
+  },
+  {
+   "test": "remove sec-fetch-mode",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 450
+  },
+  {
+   "test": "remove sec-fetch-site",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 443
+  },
+  {
+   "test": "remove session_id",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 67
+  },
+  {
+   "test": "remove sessionid",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 147
+  },
+  {
+   "test": "remove source",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 594
+  },
+  {
+   "test": "remove store_etas",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 415
+  },
+  {
+   "test": "remove store_id",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.833,
+   "ms": 598
+  },
+  {
+   "test": "remove store_ids",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 219
+  },
+  {
+   "test": "remove store_serviceability",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 229
+  },
+  {
+   "test": "remove storeid",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 220
+  },
+  {
+   "test": "remove tenant",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 183
+  },
+  {
+   "test": "remove user-agent",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 125
+  },
+  {
+   "test": "remove x-csrf-secret",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 97
+  },
+  {
+   "test": "remove x-timezone",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 185
+  },
+  {
+   "test": "remove x-widget-id",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 89
+  },
+  {
+   "test": "remove x-without-bearer",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 95
+  },
+  {
+   "test": "remove x-xsrf-token",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 125
+  },
+  {
+   "test": "remove all 'store' headers (5)",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 91
+  },
+  {
+   "test": "remove all 'auth/token' headers (3)",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.889,
+   "ms": 378
+  },
+  {
+   "test": "remove all 'session' headers (2)",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 156
+  },
+  {
+   "test": "remove all 'device' headers (2)",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 125
+  },
+  {
+   "test": "remove all 'request id' headers (2)",
+   "verdict": "FAIL",
+   "status": 429,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 104
+  },
+  {
+   "test": "remove all cookies",
+   "verdict": "FAIL-SOFT",
+   "status": 202,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 70
+  },
+  {
+   "test": "remove cookie _gcl_au",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 188
+  },
+  {
+   "test": "remove cookie _ga",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 177
+  },
+  {
+   "test": "remove cookie aws-waf-token",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 159
+  },
+  {
+   "test": "remove cookie _fbp",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 94
+  },
+  {
+   "test": "remove cookie isAuth",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 145
+  },
+  {
+   "test": "remove cookie user_id",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 115
+  },
+  {
+   "test": "remove cookie _ga_37QQVCR1ZS",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 101
+  },
+  {
+   "test": "remove cookie accessToken",
+   "verdict": "FAIL-SOFT",
+   "status": 202,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 147
+  },
+  {
+   "test": "remove cookie refreshToken",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 149
+  },
+  {
+   "test": "remove cookie _ga_52LKG2B3L1",
+   "verdict": "FAIL",
+   "status": 401,
+   "products": 0,
+   "overlap": 0.0,
+   "ms": 227
+  },
+  {
+   "test": "only 18 headers + 10 cookies",
+   "verdict": "SAME",
+   "status": 200,
+   "products": 30,
+   "overlap": 0.821,
+   "ms": 436
+  }
+ ]
+}

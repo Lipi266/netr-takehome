@@ -1,0 +1,57 @@
+== Crawl
+run1: 13:52-13:59 IST (7 min), 3 get_page + 90 search pages, 90/90 accepted, 93 HTTP requests incl. retries, 0 requests needed a retry, 30/30 searches filled all 3 pages, 3098 CSV rows
+run2: 14:30-14:37 IST (7 min), 3 get_page + 90 search pages, 90/90 accepted, 93 HTTP requests incl. retries, 0 requests needed a retry, 30/30 searches filled all 3 pages, 3103 CSV rows
+
+== Run-to-run stability, first 8 grid slots (30 address x keyword pairs)
+pairs compared: 30
+same product in the same slot: mean 77% (min 12%)
+same ad/organic pattern of the 8 slots: mean 100%
+organic products in first 8, set overlap: mean 87% (min 33%); identical organic order in 21/30 pairs
+sponsored products in first 8, set overlap: mean 76% (min 33%)
+
+== run1: shelf
+grid slots 2682: real matches 2477, 'similar products'/'more to explore' 205
+sponsored share: all grid matches 44%, first 8 slots 49%
+sponsored share of first 8 by keyword: protein bar 50%, peanut butter 50%, greek yogurt 50%, cold coffee 50%, energy drink 50%, dark chocolate 50%, muesli 50%, ice cream 50%, chips 50%, paneer 38%
+rows by placement: {'grid': 2682, 'sponsored_brand_carousel': 287, 'out_of_stock_block': 69, 'select_picks_carousel': 60}
+rows by source store: {'primary': 2837, 'tertiary': 74, 'secondary': 187}
+CPC ads whose advertiser_id is not the product's brand: 118/1101 (11%); top advertiser ids: {'1418b9a6': 115, 'f5cb2af6': 3}
+previously-bought boost: fields present on 486 organic grid items (page 1 only); moved 0
+Zepto's own flag is_user_personalized_ranking_done, per search page: {False: 90}
+out-of-stock block: 69 products in 6 searches (greek yogurt, paneer); grid rows out of stock: 0
+products holding both an ad and an organic slot in the same search: 417 in 30/30 searches; ad slot above its organic slot in 347, below in 70
+  by brand: Epigamia ad above organic x30, Yoga Bar ad below organic x29, Amul ad above organic x29, MyFitness ad above organic x26, Yoga Bar ad above organic x25, Red Bull ad above organic x20, Bingo! ad above organic x18, Darkins Chocolates ad above organic x15
+
+== run2: shelf
+grid slots 2679: real matches 2446, 'similar products'/'more to explore' 233
+sponsored share: all grid matches 43%, first 8 slots 49%
+sponsored share of first 8 by keyword: protein bar 50%, peanut butter 50%, greek yogurt 50%, cold coffee 50%, energy drink 50%, dark chocolate 50%, muesli 50%, ice cream 50%, chips 50%, paneer 38%
+rows by placement: {'grid': 2679, 'sponsored_brand_carousel': 284, 'out_of_stock_block': 80, 'select_picks_carousel': 60}
+rows by source store: {'primary': 2838, 'tertiary': 84, 'secondary': 181}
+CPC ads whose advertiser_id is not the product's brand: 118/1069 (11%); top advertiser ids: {'1418b9a6': 115, 'f5cb2af6': 3}
+previously-bought boost: fields present on 517 organic grid items (page 1 only); moved 0
+Zepto's own flag is_user_personalized_ranking_done, per search page: {False: 90}
+out-of-stock block: 80 products in 7 searches (energy drink, greek yogurt, paneer); grid rows out of stock: 0
+products holding both an ad and an organic slot in the same search: 405 in 30/30 searches; ad slot above its organic slot in 337, below in 68
+  by brand: Yoga Bar ad above organic x30, Amul ad above organic x28, Yoga Bar ad below organic x25, MyFitness ad above organic x25, Epigamia ad above organic x19, Red Bull ad above organic x19, Bingo! ad above organic x17, Phab ad above organic x15
+
+== Amul (run1; run2 in brackets)
+keywords with any Amul row: 6/10; never seen: chips, energy drink, muesli, protein bar
+  cold coffee     Koramangala 5th Block  best organic rank 4 (4), slots in first 8: 3 (3), match slots 4 (4), own ads 3 (3), out-of-stock block 0 (0)
+  cold coffee     Whitefield (ITPL Main Road) best organic rank 4 (4), slots in first 8: 3 (3), match slots 4 (4), own ads 3 (3), out-of-stock block 0 (0)
+  cold coffee     Yelahanka New Town     best organic rank 4 (4), slots in first 8: 3 (3), match slots 3 (5), own ads 2 (4), out-of-stock block 0 (0)
+  dark chocolate  Koramangala 5th Block  best organic rank 1 (1), slots in first 8: 6 (5), match slots 15 (15), own ads 6 (6), out-of-stock block 0 (0)
+  dark chocolate  Whitefield (ITPL Main Road) best organic rank 1 (1), slots in first 8: 6 (4), match slots 15 (15), own ads 6 (6), out-of-stock block 0 (0)
+  dark chocolate  Yelahanka New Town     best organic rank 1 (1), slots in first 8: 6 (5), match slots 15 (15), own ads 6 (6), out-of-stock block 0 (0)
+  greek yogurt    Koramangala 5th Block  best organic rank 7 (7), slots in first 8: 0 (0), match slots 1 (1), own ads 0 (0), out-of-stock block 2 (2)
+  greek yogurt    Whitefield (ITPL Main Road) best organic rank 7 (7), slots in first 8: 0 (0), match slots 1 (1), own ads 0 (0), out-of-stock block 2 (2)
+  greek yogurt    Yelahanka New Town     best organic rank 7 (7), slots in first 8: 0 (0), match slots 1 (1), own ads 0 (0), out-of-stock block 2 (2)
+  ice cream       Koramangala 5th Block  best organic rank 2 (2), slots in first 8: 2 (2), match slots 12 (12), own ads 0 (0), out-of-stock block 0 (0)
+  ice cream       Whitefield (ITPL Main Road) best organic rank 2 (2), slots in first 8: 2 (2), match slots 11 (11), own ads 0 (0), out-of-stock block 0 (0)
+  ice cream       Yelahanka New Town     best organic rank 2 (2), slots in first 8: 2 (2), match slots 12 (12), own ads 0 (0), out-of-stock block 0 (0)
+  paneer          Koramangala 5th Block  best organic rank 2 (2), slots in first 8: 1 (1), match slots 2 (2), own ads 0 (0), out-of-stock block 0 (0)
+  paneer          Whitefield (ITPL Main Road) best organic rank 2 (2), slots in first 8: 1 (1), match slots 2 (2), own ads 0 (0), out-of-stock block 0 (0)
+  paneer          Yelahanka New Town     best organic rank 2 (2), slots in first 8: 1 (1), match slots 2 (2), own ads 0 (0), out-of-stock block 0 (0)
+  peanut butter   Koramangala 5th Block  best organic rank 5 (5), slots in first 8: 3 (3), match slots 6 (6), own ads 3 (3), out-of-stock block 0 (0)
+  peanut butter   Whitefield (ITPL Main Road) best organic rank 5 (5), slots in first 8: 3 (4), match slots 8 (8), own ads 4 (4), out-of-stock block 0 (0)
+  peanut butter   Yelahanka New Town     best organic rank 5 (6), slots in first 8: 4 (4), match slots 8 (8), own ads 4 (4), out-of-stock block 0 (0)

@@ -1,0 +1,7 @@
+# Login captures hold session tokens: never commit them.
+session/
+*.curl
+*.har
+# Full raw crawl stays local; a few redacted samples go in samples/ for the submission.
+raw/
+__pycache__/

@@ -1,0 +1,30 @@
+run run2: 3103 rows, 30 searches
+
+All checks passed.
+
+FOR INFORMATION
+  IsOrganicBucket agrees with uclId (page 1): 900
+  IsOrganicBucket agrees with uclId (page 2): 381
+  IsOrganicBucket agrees with uclId (page 3): 305
+  IsOrganicBucket disagrees with uclId (page 2): 511
+  IsOrganicBucket disagrees with uclId (page 3): 582
+  ads where advertiser_id != product brandId (grid): 118
+  carousel non-product card: MEDIA_ITEM: 54
+  grid rows in section: more_to_explore: 165
+  grid rows in section: results: 2446
+  grid rows in section: similar_products: 68
+  organic items not moved by boost: 517
+  rows by placement: grid: 2679
+  rows by placement: out_of_stock_block: 80
+  rows by placement: select_picks_carousel: 60
+  rows by placement: sponsored_brand_carousel: 284
+  rows from primary store: 2838
+  rows from secondary store: 181
+  rows from tertiary store: 84
+  section header seen: more_to_explore: 6
+  section header seen: similar_products: 4
+  widget not turned into rows: ORTHOGONAL_CROSS_SELL_WIDGET: 24
+  widget not turned into rows: SEARCH_TITLE_WIDGET: 30
+  widget not turned into rows: SPACER_More to Explore: 6
+  widget not turned into rows: SPACER_Similar Products: 4
+  widget not turned into rows: TOP_FILTERS: 30

@@ -1,0 +1,1367 @@
+{
+ "meta": {
+  "kind": "get_page",
+  "run_id": "run1",
+  "locality": "Koramangala 5th Block, 560095",
+  "lat": 12.93484,
+  "lng": 77.61898,
+  "coord_source": "OSM neighbourhood 'Koramangala 5th Block' (PIN 560095)",
+  "requested_at": "2026-11-30T13:52:52+05:30",
+  "http_status": 200,
+  "attempts": 1,
+  "accepted": true,
+  "sample_note": "location -> stores: storeServiceableResponse and etaServiceableInfo",
+  "removed_keys": [
+   "/pageLayout/header/widget/experiments",
+   "/pageLayout/headerV2/primaryWidgets[]/experiments",
+   "/pageLayout/homePageExperiment",
+   "/passDetails",
+   "userSessionId (removed at crawl time)"
+  ]
+ },
+ "response": {
+  "endOfPage": false,
+  "storeServiceableResponse": {
+   "isNightlyStore": false,
+   "secondaryStoreIds": [
+    "843e630a-7896-462d-b7cf-712140483ed3"
+   ],
+   "serviceable": true,
+   "storeId": "796c71f3-568e-4d6d-8767-87285ad4f23a"
+  },
+  "pageLayout": {
+   "bottomNav": {
+    "default": "HOME",
+    "items": [
+     {
+      "activeIcon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/2ff6905e-f04c-41c3-8295-3df72bfff080.svg",
+      "activeIconV2": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/2ff6905e-f04c-41c3-8295-3df72bfff080.svg",
+      "deeplinkUrl": "https://shop.zeptonow.com/Home",
+      "icon": "https://ik.imagekit.io/jupdt2k6txi/app/bottom-nav/home-2.png",
+      "id": "HOME",
+      "inactiveIcon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/df6c8f66-c05c-407c-9ad9-7181bc9d91e3.svg",
+      "inactiveIconV2": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/df6c8f66-c05c-407c-9ad9-7181bc9d91e3.svg",
+      "label": "Home"
+     },
+     {
+      "activeIcon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/814b164e-5472-445b-b676-b73292c0c325.svg",
+      "activeIconV2": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/814b164e-5472-445b-b676-b73292c0c325.svg",
+      "deeplinkUrl": "https://shop.zeptonow.com/CategoryList?pageId=PAGE_IN_PAGE&title=All%20Categories&disableBackButton=true&layoutId=9277",
+      "icon": "https://ik.imagekit.io/jupdt2k6txi/app/bottom-nav/categories-2.png",
+      "id": "CATEGORIES",
+      "inactiveIcon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/95264952-fe88-4210-96fb-069fc3d18706.svg",
+      "inactiveIconV2": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/95264952-fe88-4210-96fb-069fc3d18706.svg",
+      "label": "Categories"
+     },
+     {
+      "activeIcon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/15552fb2-114b-4a3c-8728-3576cf5067bb.png",
+      "activeIconV2": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/15552fb2-114b-4a3c-8728-3576cf5067bb.png",
+      "activeLottie": "",
+      "activeLottieInLoop": true,
+      "deeplinkUrl": "https://www.zepto.com/LayoutEngine?pageId=PAGE_IN_PAGE&layoutId=35185&isLMSPIPEnabled=true&isHeaderWidgetized=true",
+      "extraParams": "",
+      "icon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/15552fb2-114b-4a3c-8728-3576cf5067bb.png",
+      "id": "Cafe_17_12",
+      "inactiveIcon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/15552fb2-114b-4a3c-8728-3576cf5067bb.png",
+      "inactiveIconV2": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/15552fb2-114b-4a3c-8728-3576cf5067bb.png",
+      "inactiveLottie": "",
+      "inactiveLottieInLoop": true,
+      "label": "Cafe",
+      "navIconType": "",
+      "thirdPartyTags": [
+       [
+        {
+         "Key": "script_dcm_impression",
+         "Value": "<SCRIPT language='JavaScript1.1' SRC='https://ad.doubleclick.net/ddm/trackimpj/N1010308.5243223ZEPTONOW.COM/B32287271.399651707;dc_trk_aid=591482540;dc_trk_cid=219461988;ord=[timestamp];dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?' attributionsrc ></SCRIPT>"
+        }
+       ]
+      ]
+     },
+     {
+      "activeIcon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/de0ec804-1cd5-4ee0-b6dc-e63f15cf1c83.png",
+      "activeIconV2": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/de0ec804-1cd5-4ee0-b6dc-e63f15cf1c83.png",
+      "deeplinkUrl": "https://www.zeptonow.com/uncl/daily-basket?scid=76b0de74-1e5a-4f33-8d7a-27eca542e0fd&title=Paan%20Essentials",
+      "extraParams": "",
+      "icon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/de0ec804-1cd5-4ee0-b6dc-e63f15cf1c83.png",
+      "id": "Paan_09_18_26",
+      "inactiveIcon": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/de0ec804-1cd5-4ee0-b6dc-e63f15cf1c83.png",
+      "inactiveIconV2": "https://ik.imagekit.io/jupdt2k6txi/inventory/banner/de0ec804-1cd5-4ee0-b6dc-e63f15cf1c83.png",
+      "label": "Bottom Nav Segment Based New",
+      "navIconType": "FULL_ICON",
+      "shouldCallAds": false,
+      "thirdPartyTags": [
+       [
+        {
+         "Key": "script_dcm_impression",
+         "Value": "<SCRIPT language='JavaScript1.1' SRC='https://ad.doubleclick.net/ddm/trackimpj/N1010308.5243223ZEPTONOW.COM/B32287271.399651707;dc_trk_aid=591482540;dc_trk_cid=219461988;ord=[timestamp];dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?' attributionsrc ></SCRIPT>"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   "endOfPage": false,
+   "experienceVariant": "SS_UNIFIED",
+   "fnvIrlVariant": "control",
+   "footerV2": {
+    "widget": {
+     "action": null,
+     "campaignName": "",
+     "data": {
+      "resolver": {
+       "params": {
+        "dataResolver": "upsell_strip_v2"
+       },
+       "subscriptions": [
+        "cart_change"
+       ],
+       "type": "cfs_upsell_resolver",
+       "url": "cfs/api/v1/bulk-widget-data",
+       "useLocal": false
+      }
+     },
+     "order": 1,
+     "widgetId": 100003339,
+     "widgetName": "Upsell_strip_cfs_homepage_v2",
+     "widgetType": "UPSELL_STRIP_WIDGET"
+    }
+   },
+   "header": {
+    "widget": {
+     "action": null,
+     "campaignName": "ETA",
+     "data": {
+      "etaInfo": {
+       "analyticsMeta": {
+        "isRaining": false,
+        "mov": 49,
+        "rainIntensity": "NO_RAIN",
+        "stressValue": 1
+       },
+       "attachedFeeInfo": {
+        "SURGE_FEE": {
+         "feeSessionId": "e888320b-4fea-4de5-aa17-9432ef1e8afa",
+         "isV2Enabled": false
+        }
+       },
+       "background": {
+        "linearGradient": {
+         "firstColor": "#F3EBFF",
+         "secondColor": "#F3EBFF"
+        }
+       },
+       "categoryConfigLoopTimeInMillisecond": 3000,
+       "categoryPrimaryText": "Delivering {categoryName} in",
+       "deliverableSubtype": "ETA_NORMAL_WITH_FULL_DELIVERY",
+       "deliverableType": "OPEN",
+       "deliveryFeeMov": 49,
+       "displayText": "Delivery In",
+       "etaInMinutes": "10",
+       "etaServiceableInfo": [
+        {
+         "cost": 588,
+         "deliverableSubtype": "ETA_NORMAL_WITH_FULL_DELIVERY",
+         "etaInMinutes": 10,
+         "isDeliverable": true,
+         "storeId": "796c71f3-568e-4d6d-8767-87285ad4f23a"
+        },
+        {
+         "cost": 11378,
+         "deliverableSubtype": "ETA_NORMAL",
+         "etaInMinutes": 23,
+         "isDeliverable": true,
+         "storeId": "843e630a-7896-462d-b7cf-712140483ed3"
+        },
+        {
+         "cost": 10658,
+         "deliverableSubtype": "ETA_NORMAL",
+         "etaInMinutes": 11,
+         "isDeliverable": true,
+         "storeId": "83aac9aa-1afa-4758-a0a4-948e3720d4fc"
+        },
+        {
+         "cost": 11556,
+         "deliverableSubtype": "ETA_NORMAL_WITH_FULL_DELIVERY",
+         "etaInMinutes": 26,
+         "isDeliverable": true,
+         "storeId": "592ccd16-8648-49d7-b9cc-550635594751"
+        }
+       ],
+       "isDeliverable": true,
+       "isScheduledDeliveryApplicable": false,
+       "secondaryBackground": {
+        "linearGradient": {
+         "firstColor": "#FFFFFF",
+         "secondColor": "#FFFFFF"
+        }
+       },
+       "secondaryText": "10 minutes",
+       "showMarketplaceTabs": true,
+       "styles": {
+        "addressLabelColor": "#000000",
+        "addressTextColor": "#707685",
+        "etaPrimaryTextColor": "#101418",
+        "etaSecondaryTextColor": "#101418",
+        "iconColor": "#101418",
+        "theme": "DARK"
+       }
+      }
+     },
+     "order": 5,
+     "viewMeta": {
+      "background": {},
+      "border": {
+       "bottomLeftRadius": 0,
+       "bottomRightRadius": 0,
+       "color": "#FFFFFF",
+       "radius": 0,
+       "topLeftRadius": 0,
+       "topRightRadius": 0,
+       "width": 0
+      },
+      "divider": {},
+      "isDefaultHeaderWidget": true,
+      "numberOfColumns": null,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "spacerHeight": 0,
+      "timer": {}
+     },
+     "widgetId": 35,
+     "widgetMeta": {},
+     "widgetName": "ETA_BANNER",
+     "widgetType": "TOP_COMMS_WIDGET"
+    }
+   },
+   "headerV2": {
+    "defaultBackground": {
+     "gradientColors": [
+      "#F3EBFF",
+      "#F3EBFF"
+     ]
+    },
+    "primaryWidgets": [
+     {
+      "action": null,
+      "campaignName": "ETA",
+      "data": {
+       "etaInfo": {
+        "analyticsMeta": {
+         "isRaining": false,
+         "mov": 49,
+         "rainIntensity": "NO_RAIN",
+         "stressValue": 1
+        },
+        "attachedFeeInfo": {
+         "SURGE_FEE": {
+          "feeSessionId": "e888320b-4fea-4de5-aa17-9432ef1e8afa",
+          "isV2Enabled": false
+         }
+        },
+        "background": {
+         "linearGradient": {
+          "firstColor": "#F3EBFF",
+          "secondColor": "#F3EBFF"
+         }
+        },
+        "categoryConfigLoopTimeInMillisecond": 3000,
+        "categoryPrimaryText": "Delivering {categoryName} in",
+        "deliverableSubtype": "ETA_NORMAL_WITH_FULL_DELIVERY",
+        "deliverableType": "OPEN",
+        "deliveryFeeMov": 49,
+        "displayText": "Delivery In",
+        "etaInMinutes": "10",
+        "etaServiceableInfo": [
+         {
+          "cost": 588,
+          "deliverableSubtype": "ETA_NORMAL_WITH_FULL_DELIVERY",
+          "etaInMinutes": 10,
+          "isDeliverable": true,
+          "storeId": "796c71f3-568e-4d6d-8767-87285ad4f23a"
+         },
+         {
+          "cost": 11378,
+          "deliverableSubtype": "ETA_NORMAL",
+          "etaInMinutes": 23,
+          "isDeliverable": true,
+          "storeId": "843e630a-7896-462d-b7cf-712140483ed3"
+         },
+         {
+          "cost": 10658,
+          "deliverableSubtype": "ETA_NORMAL",
+          "etaInMinutes": 11,
+          "isDeliverable": true,
+          "storeId": "83aac9aa-1afa-4758-a0a4-948e3720d4fc"
+         },
+         {
+          "cost": 11556,
+          "deliverableSubtype": "ETA_NORMAL_WITH_FULL_DELIVERY",
+          "etaInMinutes": 26,
+          "isDeliverable": true,
+          "storeId": "592ccd16-8648-49d7-b9cc-550635594751"
+         }
+        ],
+        "isDeliverable": true,
+        "isScheduledDeliveryApplicable": false,
+        "secondaryBackground": {
+         "linearGradient": {
+          "firstColor": "#FFFFFF",
+          "secondColor": "#FFFFFF"
+         }
+        },
+        "secondaryText": "10 minutes",
+        "showMarketplaceTabs": true,
+        "styles": {
+         "addressLabelColor": "#000000",
+         "addressTextColor": "#707685",
+         "etaPrimaryTextColor": "#101418",
+         "etaSecondaryTextColor": "#101418",
+         "iconColor": "#101418",
+         "theme": "DARK"
+        }
+       }
+      },
+      "order": 5,
+      "viewMeta": {
+       "background": {},
+       "border": {
+        "bottomLeftRadius": 0,
+        "bottomRightRadius": 0,
+        "color": "#FFFFFF",
+        "radius": 0,
+        "topLeftRadius": 0,
+        "topRightRadius": 0,
+        "width": 0
+       },
+       "divider": {},
+       "isDefaultHeaderWidget": true,
+       "numberOfColumns": null,
+       "padding": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "spacerHeight": 0,
+       "timer": {}
+      },
+      "widgetId": 35,
+      "widgetMeta": {},
+      "widgetName": "ETA_BANNER",
+      "widgetType": "TOP_COMMS_WIDGET"
+     },
+     {
+      "action": null,
+      "campaignName": "",
+      "data": {
+       "items": [
+        {
+         "type": "SEARCH_BAR_TYPE"
+        }
+       ]
+      },
+      "order": 6,
+      "viewMeta": {
+       "background": {},
+       "border": {
+        "bottomLeftRadius": 0,
+        "bottomRightRadius": 0,
+        "color": "#FFFFFF",
+        "radius": 0,
+        "topLeftRadius": 0,
+        "topRightRadius": 0,
+        "width": 0
+       },
+       "divider": {},
+       "isDefaultHeaderWidget": true,
+       "isSticky": true,
+       "numberOfColumns": null,
+       "padding": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "spacerHeight": 0,
+       "timer": {}
+      },
+      "widgetFooter": {
+       "ctaButton": {},
+       "viewMeta": {
+        "numberOfColumns": null,
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ]
+       }
+      },
+      "widgetHeader": {
+       "actionButton": {
+        "positionMeta": {}
+       },
+       "infoText": "",
+       "rightCta": {
+        "actionId": "ba2cbeed-32b8-4d74-87b3-09615c444026",
+        "actionType": "DEEPLINK_NAVIGATION"
+       },
+       "subTitle": "",
+       "title": "",
+       "viewMeta": {
+        "background": {},
+        "infoTextProps": {},
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "subTitleColor": "#2B1E35",
+        "subtitleProps": {
+         "color": "#2B1E35"
+        },
+        "titleColor": "#2B1E35",
+        "titleProps": {
+         "color": "#2B1E35"
+        }
+       }
+      },
+      "widgetId": 100010790,
+      "widgetMeta": {
+       "aspectRatio": 2.52,
+       "background": {},
+       "border": {
+        "bottomLeftRadius": 0,
+        "bottomRightRadius": 0,
+        "color": "#FFFFFF",
+        "radius": 0,
+        "topLeftRadius": 0,
+        "topRightRadius": 0,
+        "width": 0
+       },
+       "padding": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "spacerHeight": 0,
+       "timer": {}
+      },
+      "widgetName": "SEARCH_INFO_WIDGET_WEB",
+      "widgetType": "SEARCH_INFO_WIDGET"
+     },
+     {
+      "action": null,
+      "data": {
+       "items": [
+        {
+         "action": {
+          "actionMeta": {
+           "header": {},
+           "params": {
+            "layout_id": 20543,
+            "tab_id": 1325
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/a767cf6e-9113-409b-b5ab-ac0d22a7db58.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 1325,
+         "inactiveIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/96bb6a90-8919-4fee-8094-2a18409e6573.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": null,
+         "layoutId": 20543,
+         "pageType": "HOME",
+         "tabMeta": null,
+         "title": "All"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#E33E62",
+               "#E33E62"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#FFFFFF",
+              "addressTextColor": "#FFFFFF",
+              "etaPrimaryTextColor": "#FFFFFF",
+              "etaSecondaryTextColor": "#FFFFFF",
+              "iconColor": "#FFFFFF",
+              "theme": "LIGHT"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 35185,
+            "tab_id": 1327
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/ff372990-cc4b-4673-b857-72acc6df492d.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {
+          "storeSegment": [
+           "78abe2c3-a94d-40d8-b06d-5a54997e0019"
+          ]
+         },
+         "header": {},
+         "id": 1327,
+         "inactiveIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/e8abccfb-64fe-4249-84d3-426eccf01e23.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#E33E62",
+          "secondColor": "#E33E62"
+         },
+         "layoutId": 35185,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Cafe"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#11565D",
+               "#1C7A83"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#FFFFFF",
+              "addressTextColor": "#FFFFFF",
+              "etaPrimaryTextColor": "#FFFFFF",
+              "etaSecondaryTextColor": "#FFFFFF",
+              "iconColor": "#FFFFFF",
+              "theme": "LIGHT"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 100000701,
+            "tab_id": 1331
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/1f04fdba-e5bd-4a5e-a1b2-0b0ee4b925da.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 1331,
+         "inactiveIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/be82f78d-d993-4838-9f4a-4c64cd387126.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#11565D",
+          "secondColor": "#1C7A83"
+         },
+         "layoutId": 100000701,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Home"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#2364E5",
+               "#2364E5"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#FFFFFF",
+              "addressTextColor": "#FFFFFF",
+              "etaPrimaryTextColor": "#FFFFFF",
+              "etaSecondaryTextColor": "#FFFFFF",
+              "iconColor": "#FFFFFF",
+              "theme": "LIGHT"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 11911,
+            "tab_id": 1328
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/18785bac-3538-46b9-9177-d02fa47ea27d.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 1328,
+         "inactiveIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/b6960301-bb3c-4b75-af0e-433a8ce0a6b9.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#2364E5",
+          "secondColor": "#2364E5"
+         },
+         "layoutId": 11911,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Toys"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#FEF5E9",
+               "#FEF5E9"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#000000",
+              "addressTextColor": "#000000",
+              "etaPrimaryTextColor": "#000000",
+              "etaSecondaryTextColor": "#000000",
+              "iconColor": "#000000",
+              "theme": "DARK"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 18118,
+            "tab_id": 1329
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#344054",
+          "height": 96,
+          "path": "inventory/banner/2fcecf63-fa18-4380-8388-1ba33ceed983.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 1329,
+         "inactiveIcon": {
+          "color": "#344054",
+          "height": 96,
+          "path": "inventory/banner/8e8a58b9-f2d7-46fb-9634-930b016499fa.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#FEF5E9",
+          "secondColor": "#FEF5E9"
+         },
+         "layoutId": 18118,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Fresh"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#1D1D1D",
+               "#1D1D1D"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#FFFFFF",
+              "addressTextColor": "#FFFFFF",
+              "etaPrimaryTextColor": "#FFFFFF",
+              "etaSecondaryTextColor": "#FFFFFF",
+              "iconColor": "#FFFFFF",
+              "theme": "LIGHT"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 100000575,
+            "tab_id": 1330
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/6cf6f28a-8583-4da3-b5af-8c486f85c2df.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 1330,
+         "inactiveIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/5c9a7bea-68b1-4bad-9fab-44cc940b72ee.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#1D1D1D",
+          "secondColor": "#484848"
+         },
+         "layoutId": 100000575,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Electronics"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#393939",
+               "#393939"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#FFFFFF",
+              "addressTextColor": "#FFFFFF",
+              "etaPrimaryTextColor": "#FFFFFF",
+              "etaSecondaryTextColor": "#FFFFFF",
+              "iconColor": "#FFFFFF",
+              "theme": "LIGHT"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 100000351,
+            "tab_id": 1746
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/604fdf4e-50b0-48a3-8bd0-83b18f558235.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 1746,
+         "inactiveIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/c882779f-738d-46f8-8656-8ebb72246b46.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#393939",
+          "secondColor": "#393939"
+         },
+         "layoutId": 100000351,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Mobiles"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#CA394B",
+               "#CA394B"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#F3F5F7",
+              "addressTextColor": "#F3F5F7",
+              "etaPrimaryTextColor": "#F3F5F7",
+              "etaSecondaryTextColor": "#F3F5F7",
+              "iconColor": "#F3F5F7",
+              "theme": "LIGHT"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 35204,
+            "tab_id": 1332
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#F3F5F7",
+          "height": 96,
+          "path": "inventory/banner/fa6f0806-d6c5-4892-911b-6e08a736aea5.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 1332,
+         "inactiveIcon": {
+          "color": "#F3F5F7",
+          "height": 96,
+          "path": "inventory/banner/fcb1b518-5047-4aee-a6c4-3677c801d2ca.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#CA394B",
+          "secondColor": "#CA394B"
+         },
+         "layoutId": 35204,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Beauty"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#222222",
+               "#222222"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#FFFFFF",
+              "addressTextColor": "#FFFFFF",
+              "etaPrimaryTextColor": "#FFFFFF",
+              "etaSecondaryTextColor": "#FFFFFF",
+              "iconColor": "#FFFFFF",
+              "theme": "LIGHT"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 100000087,
+            "tab_id": 1333
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/a7a956c8-606d-4205-8684-7986b5e5ecb2.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 1333,
+         "inactiveIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/331fa0bc-afda-409d-a201-acc3deedaa2d.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#222222",
+          "secondColor": "#222222"
+         },
+         "layoutId": 100000087,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Fashion"
+        },
+        {
+         "action": {
+          "actionMeta": {
+           "header": {
+            "viewMeta": {
+             "background": {
+              "gradientColors": [
+               "#222222",
+               "#222222"
+              ],
+              "image": {
+               "height": 100,
+               "path": "/path/image.svg",
+               "width": 100
+              }
+             },
+             "styles": {
+              "addressLabelColor": "#FFFFFF",
+              "addressTextColor": "#FFFFFF",
+              "etaPrimaryTextColor": "#FFFFFF",
+              "etaSecondaryTextColor": "#FFFFFF",
+              "iconColor": "#FFFFFF",
+              "theme": "LIGHT"
+             }
+            }
+           },
+           "params": {
+            "layout_id": 35173,
+            "tab_id": 100000151
+           }
+          },
+          "actionType": "UPDATE_PAGE_LAYOUT"
+         },
+         "activeIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/ad022126-1c65-4990-a2a6-e38734840596.png",
+          "width": 96
+         },
+         "activeTitleColor": "#9A16CA",
+         "barColor": "#9A16CA",
+         "eligibility": {},
+         "header": {},
+         "id": 100000151,
+         "inactiveIcon": {
+          "color": "#FFFFFF",
+          "height": 96,
+          "path": "inventory/banner/0214a640-5df4-4f8c-80eb-79b7890ac676.png",
+          "width": 96
+         },
+         "inactiveTitleColor": "#586274",
+         "isUnserviceable": false,
+         "itemGradient": {
+          "firstColor": "#222222",
+          "secondColor": "#222222"
+         },
+         "layoutId": 35173,
+         "pageType": "PAGE_IN_PAGE",
+         "tabMeta": null,
+         "title": "Pharmacy"
+        }
+       ]
+      },
+      "order": 1,
+      "viewMeta": {
+       "background": {},
+       "border": {
+        "bottomLeftRadius": 0,
+        "bottomRightRadius": 0,
+        "color": "#FFFFFF",
+        "radius": 0,
+        "topLeftRadius": 0,
+        "topRightRadius": 0,
+        "width": 0
+       },
+       "divider": {},
+       "isSticky": true,
+       "numberOfColumns": null,
+       "padding": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "timer": {}
+      },
+      "widgetId": 59198,
+      "widgetMeta": {},
+      "widgetName": "Multitab_V1_Widget",
+      "widgetType": "MULTITAB_V1_WIDGET"
+     }
+    ],
+    "secondaryWidgets": {
+     "widgets": []
+    },
+    "topNavBarWidget": {}
+   },
+   "isE2EAdsEnabled": false,
+   "isEmiEnabled": true,
+   "isListsEnabled": true,
+   "isScheduleDeliveryEnabled": true,
+   "isYfpEnabled": true,
+   "isZeptoThreeEnabled": true,
+   "lastWidgetId": 100014178,
+   "nextPageParams": {
+    "check_for_fallback_layout": true,
+    "eta_raining": false,
+    "is_continuous_feed": false,
+    "last_widget_id": 100014178,
+    "layout_id": 20543,
+    "page_number": 1
+   },
+   "pageID": "HOME",
+   "pageMeta": {
+    "actions": {},
+    "floatingAction": {
+     "actionType": "DEEPLINK_NAVIGATION",
+     "deeplinkUrl": "https://shop.zeptonow.com/Checkout",
+     "id": "CART",
+     "isShowCartValue": false,
+     "widgetMeta": {
+      "bachatItemCount": {
+       "style": {
+        "color": "#ffffffbf"
+       },
+       "text": "",
+       "variant": "Body_B12_Medium"
+      },
+      "bachatLeftIcon": {
+       "height": 18,
+       "hidePadding": false,
+       "id": "3376652d-d16d-4327-a916-9723ebc6c0c3",
+       "lottiePath": null,
+       "mediaType": "IMAGE",
+       "name": "cart-icon.svg",
+       "path": "app/svg/d5658371-64a9-413e-a870-ac358b88f10a.svg",
+       "relativePath": null,
+       "videoPath": "",
+       "width": 18
+      },
+      "bachatTitle": {
+       "style": {
+        "color": "#FFFFFF"
+       },
+       "text": "Cart",
+       "variant": "Body_B14_Bold"
+      },
+      "bgColor": {
+       "BACHAT": "#F9105E",
+       "SUPER_SAVER": "#067031",
+       "ZEPTO_NOW": "#F9105E"
+      },
+      "cartBgColor": {
+       "SUPER_SAVER": "#1A7B41",
+       "ZEPTO_NOW": "#DB0E53"
+      },
+      "itemCount": {
+       "style": {
+        "color": "#FFFFFF"
+       },
+       "text": "",
+       "variant": "body4"
+      },
+      "leftIcon": {
+       "height": 36,
+       "hidePadding": false,
+       "id": "3376652d-d16d-4327-a916-9723ebc6c0c3",
+       "lottiePath": null,
+       "mediaType": "IMAGE",
+       "name": "CartIcon (1).svg",
+       "path": "inventory/banner/94822682-8804-489c-8310-c259de97a222.svg",
+       "relativePath": null,
+       "videoPath": "",
+       "width": 36
+      },
+      "price": {
+       "style": {
+        "color": "#FFFFFF"
+       },
+       "text": "",
+       "variant": "body4"
+      },
+      "rightIcon": {
+       "height": 24,
+       "hidePadding": false,
+       "id": "fb84df67-1ee7-4fcb-a57b-0b3c480482fe",
+       "lottiePath": null,
+       "mediaType": "IMAGE",
+       "name": "chevron-right (1).svg",
+       "path": "inventory/banner/4b5b80ab-e3d0-49a1-8101-86d57ce79003.svg",
+       "relativePath": null,
+       "videoPath": "",
+       "width": 24
+      },
+      "title": {
+       "style": {
+        "color": "#FFFFFF"
+       },
+       "text": "View Cart",
+       "variant": "cta2"
+      }
+     }
+    },
+    "onPageLoadActions": null
+   },
+   "pageReloadTime": 900000,
+   "selectedLayoutId": 20543,
+   "selectedTabId": 1325,
+   "smartBasketAvailable": true,
+   "widgets": [
+    {
+     "action": null,
+     "data": {},
+     "viewMeta": {
+      "numberOfColumns": null,
+      "padding": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "spacerHeight": 1
+     },
+     "widgetId": 0,
+     "widgetKey": "fad0e053-d345-4b54-b648-8da0e7576ca0",
+     "widgetName": "SPACER_BOTTOM_EMPTY",
+     "widgetType": "SPACER"
+    }
+   ]
+  },
+  "unserviceableDetails": null,
+  "externalVendorServiceabilityInfo": null,
+  "festivalUITheme": "NOTHEME",
+  "datasource": "LS",
+  "showWalletIconOnHeader": true,
+  "nextPageParams": null,
+  "storeServiceableResponseV2": [
+   {
+    "serviceable": true,
+    "storeId": "796c71f3-568e-4d6d-8767-87285ad4f23a",
+    "storeConstruct": "PRIMARY_STORE",
+    "isNightlyStore": false
+   },
+   {
+    "serviceable": true,
+    "storeId": "843e630a-7896-462d-b7cf-712140483ed3",
+    "storeConstruct": "SECONDARY_STORE",
+    "isNightlyStore": false
+   }
+  ],
+  "isEntryPageEnabled": false,
+  "marketplaceType": "SUPER_SAVER",
+  "lmsEnabled": true,
+  "topNavBadge": null,
+  "isPdpV2Enabled": true,
+  "showBacchatInAppNudges": true,
+  "storeDetailsResponse": {
+   "city": {
+    "country": "India",
+    "name": "Bengaluru",
+    "state": "Karnataka"
+   },
+   "cityId": "8ed26cb7-eb7d-4b7b-8d8c-3e93d5855bdd",
+   "closeTime": "18:30:00",
+   "estimatedLaunchDate": "2024-08-24T00:00:00Z",
+   "id": "796c71f3-568e-4d6d-8767-87285ad4f23a",
+   "initiateSdkNewFlow": true,
+   "isActive": true,
+   "isFullNightDeliveryEnabled": true,
+   "isLive": true,
+   "isOnline": true,
+   "issueAtStore": false,
+   "name": "BLR-BTM Layout Network-3",
+   "openTime": "00:30:00",
+   "phase": "LIVE",
+   "raining": false,
+   "servicableGeofence": [],
+   "standStillMode": false,
+   "takingOrders": true,
+   "type": "RETAIL_STORE"
+  },
+  "isCafeLive": false,
+  "preloadDeeplinks": [],
+  "compressedDebugInfo": "AgR7fQ==",
+  "storeServiceableInfo": {
+   "storeServiceability": {
+    "data": {
+     "592ccd16-8648-49d7-b9cc-550635594751": {
+      "cost": 11556,
+      "eta": 26,
+      "type": "TERTIARY_STORE"
+     },
+     "796c71f3-568e-4d6d-8767-87285ad4f23a": {
+      "cost": 588,
+      "eta": 10,
+      "type": "PRIMARY_STORE"
+     },
+     "83aac9aa-1afa-4758-a0a4-948e3720d4fc": {
+      "cost": 10658,
+      "eta": 11,
+      "type": "TERTIARY_STORE"
+     },
+     "843e630a-7896-462d-b7cf-712140483ed3": {
+      "cost": 11378,
+      "eta": 23,
+      "type": "SECONDARY_STORE"
+     }
+    },
+    "version": "v1"
+   },
+   "storeServiceabilityView": {
+    "592ccd16-8648-49d7-b9cc-550635594751": {
+     "deliverableSubtype": "ETA_NORMAL_WITH_FULL_DELIVERY",
+     "etaInMinutes": 26,
+     "isDeliverable": true,
+     "isNightlyStore": false,
+     "serviceable": true,
+     "storeConstruct": "TERTIARY_STORE"
+    },
+    "796c71f3-568e-4d6d-8767-87285ad4f23a": {
+     "deliverableSubtype": "ETA_NORMAL_WITH_FULL_DELIVERY",
+     "etaInMinutes": 10,
+     "isDeliverable": true,
+     "isNightlyStore": false,
+     "serviceable": true,
+     "storeConstruct": "PRIMARY_STORE"
+    },
+    "83aac9aa-1afa-4758-a0a4-948e3720d4fc": {
+     "deliverableSubtype": "ETA_NORMAL",
+     "etaInMinutes": 11,
+     "isDeliverable": true,
+     "isNightlyStore": false,
+     "serviceable": true,
+     "storeConstruct": "TERTIARY_STORE"
+    },
+    "843e630a-7896-462d-b7cf-712140483ed3": {
+     "deliverableSubtype": "ETA_NORMAL",
+     "etaInMinutes": 23,
+     "isDeliverable": true,
+     "isNightlyStore": false,
+     "serviceable": true,
+     "storeConstruct": "SECONDARY_STORE"
+    }
+   }
+  },
+  "eligibleMarketplaces": [
+   {
+    "name": "SUPER_SAVER"
+   }
+  ],
+  "defaultMarketplace": "ZEPTO_NOW",
+  "appConfig": {
+   "categoryIdsForPdpFallback": [
+    "d6c455aa-496b-4599-8f7d-81ecee8cf5a3",
+    "2e5eae34-1666-4ddc-8903-76e6547f72e4",
+    "875671b0-ec18-42c7-9749-c2cf165509fa",
+    "26e64367-19ad-4f80-a763-42599d4215ee",
+    "513e1b9e-7f62-4063-bf57-4335521dc5de",
+    "966dc8a0-8f21-420e-a897-8dd70b4228f6",
+    "f6e7553c-7720-40b2-8de3-9a6a10f285dc",
+    "27b4b613-108e-4c77-91e6-b839d542385b"
+   ],
+   "featureToCategoryIdForPdpFallback": {
+    "aspectRatio5x6": [
+     "966dc8a0-8f21-420e-a897-8dd70b4228f6"
+    ]
+   },
+   "eligibleFeatures": [
+    "SELECT"
+   ]
+  },
+  "isZcoinEnabled": false,
+  "mismatchTriggers": {
+   "checkMovMismatch": false
+  }
+ }
+}
